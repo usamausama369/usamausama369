@@ -1,0 +1,43 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily 03:00 UTC = 08:00 PKT
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile/**"
+      - "render.py"
+      - "!profile/cards/**"
+      - "!profile/data/**"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow
+      - name: Fetch real GitHub stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: usamausama369
+        run: python profile/fetch.py
+      - name: Render cards
+        run: python render.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards profile/config.json profile/data
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update profile cards"
+            git push
+          fi
