@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="84" viewBox="0 0 1280 84"><style>
+.sq{animation:pop 12s infinite}.tx{animation:fade 12s infinite}
+@keyframes pop{0%{opacity:0}8%,88%{opacity:1}100%{opacity:0}}
+@keyframes fade{0%{opacity:0}10%,90%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.sq,.tx{animation:none;opacity:1}}
+text{font-family:ui-monospace,'JetBrains Mono',Consolas,monospace}</style><rect width="1280" height="84" rx="14" fill="#ffffff" stroke="#d0d7de"/><text class="tx" style="animation-delay:0s" x="48" y="55" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">Featured Projects — live &amp; free</text></svg>
