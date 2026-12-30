@@ -1,0 +1,115 @@
+{
+ "username": "usamausama369",
+ "name": "USAMA",
+ "role": "Freelancer · Digital Creator · Video Editor · AI Enthusiast",
+ "location": "Pakistan",
+ "website": "https://usamaabid.live",
+ "about": [
+  "Building free web tools at usamaabid.live",
+  "Learning Python, AI/ML and data science",
+  "Shipped 5 live tools: Citation Maker, SafeShot, RealTake, CleanText, InvoicePro",
+  "BSc Computer Science · Digital Creator"
+ ],
+ "stack": [
+  [
+   "Languages",
+   [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Kotlin"
+   ]
+  ],
+  [
+   "Tools",
+   [
+    "Node.js",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Android Studio"
+   ]
+  ],
+  [
+   "Platforms",
+   [
+    "Cloudflare",
+    "Make",
+    "n8n",
+    "CapCut"
+   ]
+  ]
+ ],
+ "projects": [
+  [
+   "Citation Maker Pro",
+   "https://cite.usamaabid.live",
+   "APA 7, MLA 9 & HEC citations from DOI/ISBN.",
+   "JavaScript",
+   [
+    "APA 7",
+    "DOI",
+    "Urdu RTL"
+   ]
+  ],
+  [
+   "SafeShot Pro",
+   "https://safeshot.usamaabid.live",
+   "Blur sensitive details in screenshots before sharing.",
+   "JavaScript",
+   [
+    "Privacy",
+    "Browser-only"
+   ]
+  ],
+  [
+   "RealTake",
+   "https://realtake.usamaabid.live",
+   "Free browser tool from the usamaabid.live toolkit.",
+   "JavaScript",
+   [
+    "Free",
+    "No signup"
+   ]
+  ],
+  [
+   "CleanText Pro",
+   "https://cleantext.usamaabid.live",
+   "Clean and fix messy text instantly in your browser.",
+   "JavaScript",
+   [
+    "Text",
+    "RTL"
+   ]
+  ],
+  [
+   "InvoicePro",
+   "https://invoicepro.usamaabid.live",
+   "Create clean invoices and export to PDF/PNG.",
+   "JavaScript",
+   [
+    "Invoices",
+    "PDF"
+   ]
+  ]
+ ],
+ "links": [
+  [
+   "Portfolio",
+   "https://usamaabid.live"
+  ],
+  [
+   "LinkedIn",
+   "https://www.linkedin.com/in/usama-abid-32a630431"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/usamaabid369"
+  ],
+  [
+   "Email",
+   "mailto:usama@usamaabid.live"
+  ]
+ ]
+}
